@@ -1,0 +1,20 @@
+{
+  "name": "alexxispn-plugins",
+  "owner": { "name": "Alexis" },
+  "metadata": {
+    "description": "Claude Code plugins for TDD and DDD workflows"
+  },
+  "plugins": [
+    {
+      "name": "outside-in-tdd",
+      "source": {
+        "source": "github",
+        "repo": "alexxispn/claude-plugin-outside-in-tdd",
+        "ref": "v1.1.0"
+      },
+      "description": "Outside-In TDD workflow with DDD patterns for hexagonal architecture projects",
+      "version": "1.1.0",
+      "keywords": ["tdd", "ddd", "hexagonal-architecture", "outside-in", "testing", "subagents"]
+    }
+  ]
+}
